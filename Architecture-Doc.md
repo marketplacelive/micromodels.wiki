@@ -12,6 +12,12 @@ OpenAI function call work flow
 
 ![openai_function_call](https://github.com/marketplacelive/micromodels/assets/11384869/a4245c5f-8404-4760-93e7-6e9f1c5e971e)
 
+The basic sequence of steps for function calling is as follows:
+
+1. Call the model with the user query and a set of functions defined in the function's parameter.
+2. The model can choose to call one or more functions; if so, the content will be a stringified JSON object adhering to your custom schema (note: the model may hallucinate parameters).
+3. Parse the string into JSON in your code, and call your function with the provided arguments if they exist.
+4. Call the model again by appending the function response as a new message, and let the model summarize the results back to the user.
 
 **UI Tasks list**
 
