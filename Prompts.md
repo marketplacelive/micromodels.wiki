@@ -72,7 +72,7 @@ UI screen
 
 Prompt used in finetune model
 
-Following is a set of dialogues that happened between a sales agent and a prospect from Siemens. ```{opportunity_notes}``` Based on the information given in triple quotes, the following sentence describes a problems that the sales agent encountered. During our discussion, some IT team personnel showed resistance as they have begun creating an AI solution that, in their opinion, will resolve numerous problems they are facing. How should we respond?
+`Following is a set of dialogues that happened between a sales agent and a prospect from Siemens. ```{opportunity_notes}``` Based on the information given in triple quotes, the following sentence describes a problems that the sales agent encountered. During our discussion, some IT team personnel showed resistance as they have begun creating an AI solution that, in their opinion, will resolve numerous problems they are facing. How should we respond?`
 
 Salesforce API - list notes of an opportunity
 
