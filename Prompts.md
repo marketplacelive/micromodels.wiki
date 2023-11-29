@@ -1,8 +1,12 @@
 **All opportunities**
 
-Prompt config name - ALL_OPPORTUNITIES_PROMPT
+Prompt config name - `ALL_OPPORTUNITIES_PROMPT`
 
 Prompt text - "List all opportunities in json array with the following format ```[\"Value 1\", \"Value 2\",...]```"
+
+Example
+
+![](/home/qburst/Pictures/Screenshots/Screenshot from 2023-11-29 16-03-37.png)
 
 ***
 
