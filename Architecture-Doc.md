@@ -8,6 +8,10 @@
 
 ![dealstream-highlevel](https://github.com/marketplacelive/micromodels/assets/11384869/ecfbfe91-91f9-4a1d-9d40-5a39ae0af0f6)
 
+OpenAI function call work flow
+
+![openai_function_call](https://github.com/marketplacelive/micromodels/assets/11384869/a4245c5f-8404-4760-93e7-6e9f1c5e971e)
+
 
 **UI Tasks list**
 
