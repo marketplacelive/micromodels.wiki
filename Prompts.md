@@ -2,18 +2,18 @@
 
 Prompt config name - `ALL_OPPORTUNITIES_PROMPT`
 
-Prompt text - "List all opportunities in json array with the following format ```[\"Value 1\", \"Value 2\",...]```"
+Prompt text - "List all opportunities in JSON array with the following format ```[\"Value 1\", \"Value 2\",...]```"
 
 Example
 
-![](/home/qburst/Pictures/Screenshots/Screenshot from 2023-11-29 16-03-37.png)
+![Screenshot from 2023-11-29 16-03-37](https://github.com/marketplacelive/micromodels/assets/11384869/b4aa92b0-5f74-41a3-8ca8-814f6ab7f77d)
 
 ***
 
-**Under performing opportunities**
+**Underperforming opportunities**
 
 Prompt config name - UNDER_PERFORMING_OPPORTUNITIES_PROMPT
-Prompt text - "List the name of all under performing opportunities in json array with the following format [\"Value 1\", \"Value 2\",...]",
+Prompt text - "List the name of all underperforming opportunities in JSON array with the following format [\"Value 1\", \"Value 2\",...]",
 
 ***
 
